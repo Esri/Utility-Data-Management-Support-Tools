@@ -12,6 +12,8 @@
 
 - [3.5](./docs/3.5)
 
+- [3.7](./docs/3.7)
+
 - [Import and Export Matrix Help](./help/ImportExport_matrix.md)
 
 - [Batch Trace Video](./help/BatchTrace.mp4)
