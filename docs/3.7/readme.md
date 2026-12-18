@@ -42,11 +42,11 @@
 |  | [SummarizeAttributeRules](./SummarizeAttributeRules.html) | Report and Summarize Attribute Rules | Generates a Mobile GDB that has a report of all the attribute rules in the workspace. |
 | Utility Network | [SummarizeUNErrors](./SummarizeUNErrors.html) | Summarize Utility Network Errors | Generates a Mobile GDB summarizing utility network errors and data inconsistencies |
 |  | [SummaryByBits](./SummaryByBits.html) | Summary by Bits | Splits the specified attributes by the specified bits present and generates data for reporting. |
-| Data Manipulation | [SwapBits](./SwapBits.html) | Swap Bits | Evaluates the values of an integer field as a bit gate and swaps bit values. |
+| Data Manipulation | [SwapBits](./SwapBits.html) | Swap Bits | Evaluates the values of an integer field as a bit gate and swaps bit values of selected rows. |
 | Asset Package | [SyncAssetPackageDataTables](./SyncAssetPackageDataTables.html) | Sync the C Tables Asset Group/Type | Sync the Asset Group and Asset Type of the Asset Package data tables to the domain tables. |
 | Utility Network | [Trace2Config](./Trace2Config.html) | Trace to Trace Configurations | Converts arcpy.un.Trace to arcpy.un.ImportTraceConfigurations |
 | Utility Network | [TraceFilesToGeodatabase](./TraceFilesToGeodatabase.html) | Trace Results To Geodatabase | Converts the JSON files from a Utility Network trace to a geodatabase. |
 | Asset Package | [TransferUtilityNetworkData](./TransferUtilityNetworkData.html) | Transfer Utility Network Data | Merge the data from one or more asset packages to an asset package or utility network. |
 | Subset | [ValidateByPolygon](./ValidateByPolygon.html) | Validate by Polygon | Runs the Validate Network Topology Geoprocessing tool for every input polygon. |
 
-`Last built 2026-05-14`
+`Last built 2026-12-18`
